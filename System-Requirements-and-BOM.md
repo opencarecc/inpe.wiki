@@ -5,7 +5,7 @@
 * Xadow GPSv2 [http://wiki.seeed.cc/Xadow_GPS_V2/]
 * Xadow Basic Sensors [http://wiki.seeed.cc/Xadow_Basic_Sensors/]
 * LiPo battery 520mAh (or higher...)
-* _[Casing material coming soon...]_
+* _[Casing material info coming soon...]_
 
 
 ###Software Requirements
