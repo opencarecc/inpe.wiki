@@ -16,4 +16,4 @@ To upload and use the InPe' firmware you will need:
     * If you are working on OS X we suggest you to run one of the aforementioned in a virtual machine. We are currently developing on Windows Vista 64 bit - Service Pack 2 running on Virtual Box [http://pclosmag.com/html/Issues/201309/page15.html - _needs to be tested!_]
     * If you are working on a Linux machine you might want to check https://www.seeed.cc/Arduino-IDE-for-RePhone-running-on-GNU-Linux-t-5198.html
 * Arduino IDE for RePhone Kit http://wiki.seeed.cc/Arduino_IDE_for_RePhone_Kit/
-* InPe' repository at https://github.com/opencarecc/inpe by clicking the **"Clone or download"** and then the **"Download ZIP"** button
+* InPe’ repository at https://github.com/opencarecc/inpe by clicking the **"Clone or download"** and then the **"Download ZIP"** button
