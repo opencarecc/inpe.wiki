@@ -1,0 +1,1 @@
+This tutorial could take between 20-30 minutes to complete depending on your skills and hardware
