@@ -1,4 +1,4 @@
-Welcome to the In Pe' wiki!
+Welcome to the InPe' wiki!
 
 In this section you will find guides and tutorials on how to setup, customize and get started with InPe'.
 
@@ -7,7 +7,7 @@ If you want to submit a bug or contribute to the project please do so in the _[I
 For comments and proposal please refer to the InPe' [website](http://inpe.opencare.cc#comments) or contact us at opencare [@] wemake [dot] cc
 
 ## Index
-* System Requirements and BOM (Bill Of Materials) *[coming soon...]*
+* [System Requirements and BOM (Bill Of Materials)](https://github.com/opencarecc/inpe/wiki/System-Requirements-and-BOM)
 * Set up the *Arduino for RePhone* development environment *[coming soon...]*
 * Test the hardware *[coming soon...]*
 * Customize the software *[coming soon...]*
