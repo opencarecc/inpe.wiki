@@ -13,6 +13,8 @@ Before we start this tutorial, it could take between 20-30 minutes to complete a
 1. Open the Arduino IDE for RePhone, click on the Tools menu and select:
     * RePhone under the Board sub-menu
     * COM5 under the Port sub-menu
-        * If you can’t see a COM5 please open Device Manager (under Control Panel) and check the number of your ports as shown in [http://wiki.seeed.cc/Xadow_GSMPlusBLE/#flashdebug-mode](http://wiki.seeed.cc/Xadow_GSMPlusBLE/#flashdebug-mode)
+        * If you can’t see a COM5 please open Device Manager (under Control Panel) and check the number of your ports as shown in
+![Flash/Debug Mode](https://raw.githubusercontent.com/SeeedDocument/Xadow_GSM-BLE/master/image/Check_ports.png)
+[http://wiki.seeed.cc/Xadow_GSMPlusBLE/#flashdebug-mode](http://wiki.seeed.cc/Xadow_GSMPlusBLE/#flashdebug-mode)
             * Always select MTK USB Modem Port to upload the code
             * Select MTK USB Debug Port to read from the Serial Monitor
