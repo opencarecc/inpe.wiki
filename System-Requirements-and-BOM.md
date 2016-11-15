@@ -8,6 +8,7 @@
 
 
 **_Software Requirements_**
+
 Besides different options for the Development Environment for RePhone, and besides some of them being more effective and powerful and supported than others (writing code directly in C++ for instance), we decided to use the Arduino IDE for RePhone Kit to lower the entry barrier and make InPe’ available to a wider audience of developers.
 * Windows XP/Vista/7/8/8.1
 * * If you are working on OS X we suggest you to run one of the aforementioned in a virtual machine. We are currently developing on Windows Vista 64 bit - Service Pack 2 running on Virtual Box [http://pclosmag.com/html/Issues/201309/page15.html]
