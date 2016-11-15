@@ -34,7 +34,7 @@ Before we start this tutorial, it could take between 20-30 minutes to complete a
 
 ### 4. Tips and tricks
 * _Power up InPe'_
-    * Your InPe’ will only work if a charged battery is connected to the Xadow GSM+BLE module (even when it’s plugged to a computer via the micro USB cable)
+    * Your InPe’ **will only work** if a charged battery is connected to the Xadow GSM+BLE module (even when it’s plugged to a computer via the micro USB cable)
     * To know more about how to power up the Xadow GSM+BLE module (in case you want to use an external power source or another kind of battery), please take a look at [http://wiki.seeed.cc/Xadow_GSMPlusBLE/#power-up](http://wiki.seeed.cc/Xadow_GSMPlusBLE/#power-up) and at [http://www.seeed.cc/(tech)-battery-life-issues-t-6182.html](http://www.seeed.cc/(tech)-battery-life-issues-t-6182.html)
 * _How to connect the modules_ - Depending on the type of module two different kinds of connectors can be used to connect modules to the Xadow GSM+BLE
     * 35 pin Xadow Connector - You can use a 35 pin FPC Cable to connect the Xadow 1.54” Touchscreen or the Xadow Audio modules to the Xadow GSM+BLE
