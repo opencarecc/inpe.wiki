@@ -32,7 +32,7 @@ Before we start this tutorial, it could take between 20-30 minutes to complete a
 * Please take a look at the **Examples** sub-menu under the **File** menu to dig deeper into the Arduino library for RePhone
     * Unfortunately most of the code is not commented, so you need to look at [https://github.com/Seeed-Studio/Arduino_IDE_for_RePhone/tree/master/hardware/arduino/mtk/libraries/](https://github.com/Seeed-Studio/Arduino_IDE_for_RePhone/tree/master/hardware/arduino/mtk/libraries/) to understand what the functions are doing
 
-### 3. Tips and tricks
+### 4. Tips and tricks
 * _Power up InPe'_
     * Your InPe’ will only work if a charged battery is connected to the Xadow GSM+BLE module (even when it’s plugged to a computer via the micro USB cable)
     * To know more about how to power up the Xadow GSM+BLE module (in case you want to use an external power source or another kind of battery), please take a look at [http://wiki.seeed.cc/Xadow_GSMPlusBLE/#power-up](http://wiki.seeed.cc/Xadow_GSMPlusBLE/#power-up) and at [http://www.seeed.cc/(tech)-battery-life-issues-t-6182.html](http://www.seeed.cc/(tech)-battery-life-issues-t-6182.html)
