@@ -9,7 +9,7 @@ For comments and proposal please refer to the InPe' [website](http://inpe.openca
 ## Index
 * [System Requirements and BOM (Bill Of Materials)](https://github.com/opencarecc/inpe/wiki/System-Requirements-and-BOM)
 * [Getting Started with the Arduino IDE for RePhone Kit](https://github.com/opencarecc/inpe/wiki/Getting-Started-with-the-Arduino-IDE-for-RePhone-Kit)
-* Test the hardware *[coming soon...]*
+* [Test the hardware *[coming soon...]*](https://github.com/opencarecc/inpe/wiki/Test-the-hardware)
 * Customize the software *[coming soon...]*
 * Laser cut and assemble the wristband *[coming soon...]*
 * DOs and DONTs *[coming soon...]*
