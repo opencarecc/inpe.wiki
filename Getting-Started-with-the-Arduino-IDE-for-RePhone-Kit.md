@@ -3,7 +3,7 @@ Before we start this tutorial, it could take between 20-30 minutes to complete a
 ### 1. Installation
 1. Launch your Windows XP/Vista/7/8/8.1 operating system (or virtual machine)
 1. Follow the instructions on [http://wiki.seeed.cc/Arduino_IDE_for_RePhone_Kit/](http://wiki.seeed.cc/Arduino_IDE_for_RePhone_Kit/) to:
-    * Download the Arduino IDE for RePhone Kit
+    * Download the _Arduino IDE for RePhone Kit_
     * Install the driver
     * Update/Flash the firmware
     * PLEASE NOTE THAT YOU WON’T BE ABLE TO UPLOAD ANY SKETCHES TO YOUR REPHONE UNLESS YOU HAVE SUCCESSFULLY COMPLETED THE ACTIONS ABOVE
