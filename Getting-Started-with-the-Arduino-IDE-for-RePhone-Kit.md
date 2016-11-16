@@ -37,7 +37,9 @@ Before we start this tutorial, it could take between 20-30 minutes to complete a
 #####_Power up InPe'_
 * Your InPe’ **will only work** if a charged battery is connected to the Xadow GSM+BLE module (even when it’s plugged to a computer via the micro USB cable)
 * To know more about how to power up the Xadow GSM+BLE module (in case you want to use an external power source or another kind of battery), please take a look at [http://wiki.seeed.cc/Xadow_GSMPlusBLE/#power-up](http://wiki.seeed.cc/Xadow_GSMPlusBLE/#power-up) and at [http://www.seeed.cc/(tech)-battery-life-issues-t-6182.html](http://www.seeed.cc/(tech)-battery-life-issues-t-6182.html)
-#####_How to connect the modules_ - Depending on the type of module two different kinds of connectors can be used to connect modules to the Xadow GSM+BLE
+
+#####_How to connect the modules_
+Depending on the type of module two different kinds of connectors can be used to connect modules to the Xadow GSM+BLE
 * 35 pin Xadow Connector - You can use a 35 pin FPC Cable to connect the Xadow 1.54” Touchscreen or the Xadow Audio modules to the Xadow GSM+BLE
     * The 35 pin FPC Cable **can NOT** be used upside down so be sure of the TOP/BOTTOM orientation
     * To connect the module lift the thin plastic flap at the front of the connector, insert the FPC Cable and secure it by pushing the plastic flap back into place
@@ -47,7 +49,9 @@ Before we start this tutorial, it could take between 20-30 minutes to complete a
     * To connect the module lift the thin plastic flap at the rear of the connector, insert the FPC Cable and secure it by pushing the plastic flap back into place
     ![11 PIN Xadow Connector](https://lh5.googleusercontent.com/8O57JOYgC8NlfTFjToXLliLdfi-KiVol4cveUveb0gPpXhThvXpd4bQRHJRh3dnZnCBSfY2zTD7Nudw=w2880-h1552)
 * ALWAYS TURN OFF THE XADOW GSM+BLE MODULE BEFORE CONNECTING ANY OTHER MODULES
-#####_GSM setup_ - To make the best out of your InPe’ (to call for emergency, send SMS alarms and notifications for instance) you would need to:
+
+#####_GSM setup_
+To make the best out of your InPe’ (to call for emergency, send SMS alarms and notifications for instance) you would need to:
 * Antenna - connect the adhesive antenna on the bottom side of the Xadow GSM+BLE module
     * The Xadow GSM+BLE module won’t be able to connect to the GSM network without the antenna
 * SIM - Insert a Nano SIM in the card slot on the top side of the Xadow GSM+BLE module
