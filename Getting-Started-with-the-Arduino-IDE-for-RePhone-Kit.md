@@ -12,16 +12,16 @@ Before we start this tutorial, it could take between 20-30 minutes to complete a
 1. Extract the content of the InPe’ repository ZIP and copy the content of the **"software"** folder inside the **"Arduino"** folder in your Windows user's **"Documents"** folder  
     * If there’s no Arduino folder inside your Windows user's Documents folder, please create one and name it “Arduino”
 1. Be sure your Xadow GSM+BLE module is connected to your computer via the micro USB cable and to the LiPo battery, it's turned on and NOT in storage mode [[http://wiki.seeed.cc/Xadow_GSMPlusBLE/#operating-mode](http://wiki.seeed.cc/Xadow_GSMPlusBLE/#operating-mode)]
-![Operating / Mass Storage Mode](https://lh5.googleusercontent.com/aOoaXSKVrkxefCDaFxtcMJykCbvKjMrfxljWc-cz5Mi70wyn24CA_3H-F4Oicpa_B2bTAXRRkiYCUuc=w2880-h1552)
-1. Open **Device Manager** (in **Control Panel**) and check the name of the ports used by Xadow GSM+BLE module [http://wiki.seeed.cc/Xadow_GSMPlusBLE/#flashdebug-mode](http://wiki.seeed.cc/Xadow_GSMPlusBLE/#flashdebug-mode)
-![Flash/Debug Mode](https://lh6.googleusercontent.com/6TpiyGEsZfhKSKR3vM5TMmp7bjw9D_xnm7IaqiKMetk8oMc_7anRsliMbuKd4OVfiQ6oI-FdLoVQGI0=w2880-h1552)
+    ![Operating / Mass Storage Mode](https://lh5.googleusercontent.com/aOoaXSKVrkxefCDaFxtcMJykCbvKjMrfxljWc-cz5Mi70wyn24CA_3H-F4Oicpa_B2bTAXRRkiYCUuc=w2880-h1552)
+1. Open **Device Manager** (in **Control Panel**) and check the name of the ports used by Xadow GSM+BLE module [[http://wiki.seeed.cc/Xadow_GSMPlusBLE/#flashdebug-mode](http://wiki.seeed.cc/Xadow_GSMPlusBLE/#flashdebug-mode)]
+    ![Flash/Debug Mode](https://lh6.googleusercontent.com/6TpiyGEsZfhKSKR3vM5TMmp7bjw9D_xnm7IaqiKMetk8oMc_7anRsliMbuKd4OVfiQ6oI-FdLoVQGI0=w2880-h1552)
     * _Always select **MTK USB Debug Port** to upload the code_
     * _Select **MTK USB Modem Port** to read from the Serial Monitor_
 1. Open the Arduino IDE for RePhone, click on the **Tools** menu and select:
     * _RePhone_ under the **Board** sub-menu
-![Select RePhone Board](https://lh4.googleusercontent.com/5irASZ3I2j9qfZrUx_Dq8-tiwS-jk5hyzNq6WolR7qYZ_PaYTwS-fZ8lEpZEtdbBQOV3I0xfZIKtK7w=w2880-h1552)
+    ![Select RePhone Board](https://lh4.googleusercontent.com/5irASZ3I2j9qfZrUx_Dq8-tiwS-jk5hyzNq6WolR7qYZ_PaYTwS-fZ8lEpZEtdbBQOV3I0xfZIKtK7w=w2880-h1552)
     * _COM5_ (or the port number corresponding to _MTK USB Debug Port_) in the **Port** sub-menu
-![Select Debug Port](https://lh3.googleusercontent.com/Kqu0DpYXVIHKcVudiy99QvX2D-5V-AtoeWA-RR4orFwNU8KQZjpMICW3gnEMAxUe4LhBGWaweTdTF4k=w2880-h1552)
+    ![Select Debug Port](https://lh3.googleusercontent.com/Kqu0DpYXVIHKcVudiy99QvX2D-5V-AtoeWA-RR4orFwNU8KQZjpMICW3gnEMAxUe4LhBGWaweTdTF4k=w2880-h1552)
 1. Click on the **File** menu and select the sketch **“rephone_helloworld”** inside the **Sketchbook** sub-menu
 1. **Upload** the sketch by clicking on the upload icon
 1. When **Done uploading** click on the **Tools** menu again and select:
@@ -41,11 +41,11 @@ Before we start this tutorial, it could take between 20-30 minutes to complete a
     * 35 pin Xadow Connector - You can use a 35 pin FPC Cable to connect the Xadow 1.54” Touchscreen or the Xadow Audio modules to the Xadow GSM+BLE
         * The 35 pin FPC Cable **can NOT** be used upside down so be sure of the TOP/BOTTOM orientation
         * To connect the module lift the thin plastic flap at the front of the connector, insert the FPC Cable and secure it by pushing the plastic flap back into place
-![35 PIN Xadow Connector](https://lh5.googleusercontent.com/2tpm7jJ9S8-XSNOC2ShFYfUa13JYRh4yPUDkzEi9VnGIpmZdvhb8YPlRk885mNYdl5O1CszQaiSVDng=w2880-h1552)
+    ![35 PIN Xadow Connector](https://lh5.googleusercontent.com/2tpm7jJ9S8-XSNOC2ShFYfUa13JYRh4yPUDkzEi9VnGIpmZdvhb8YPlRk885mNYdl5O1CszQaiSVDng=w2880-h1552)
     * 11 pin Xadow Connector - You can use a 11 pin FPC Cable to connect any other modules to the Xadow GSM+BLE
         * The 11 pin FPC Cable **can** be used upside down
         * To connect the module lift the thin plastic flap at the rear of the connector, insert the FPC Cable and secure it by pushing the plastic flap back into place
-![11 PIN Xadow Connector](https://lh5.googleusercontent.com/8O57JOYgC8NlfTFjToXLliLdfi-KiVol4cveUveb0gPpXhThvXpd4bQRHJRh3dnZnCBSfY2zTD7Nudw=w2880-h1552)
+    ![11 PIN Xadow Connector](https://lh5.googleusercontent.com/8O57JOYgC8NlfTFjToXLliLdfi-KiVol4cveUveb0gPpXhThvXpd4bQRHJRh3dnZnCBSfY2zTD7Nudw=w2880-h1552)
     * ALWAYS TURN OFF THE XADOW GSM+BLE MODULE BEFORE CONNECTING ANY OTHER MODULES
 * _GSM setup_ - To make the best out of your InPe’ (to call for emergency, send SMS alarms and notifications for instance) you would need to:
     * Antenna - connect the adhesive antenna on the bottom side of the Xadow GSM+BLE module
