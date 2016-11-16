@@ -16,15 +16,17 @@ Before we start this tutorial, it could take between 20-30 minutes to complete a
 1. Open **Device Manager** (in Control Panel) and check the number of the ports used by Xadow GSM+BLE module, as shown in
     ![Flash/Debug Mode](https://raw.githubusercontent.com/SeeedDocument/Xadow_GSM-BLE/master/image/Check_ports.png)
     [http://wiki.seeed.cc/Xadow_GSMPlusBLE/#flashdebug-mode](http://wiki.seeed.cc/Xadow_GSMPlusBLE/#flashdebug-mode)
-    * Always select **MTK USB Modem Port** to upload the code
-    * Select **MTK USB Debug Port** to read from the Serial Monitor
+    * Always select **MTK USB Debug Port** to upload the code
+    * Select **MTK USB Modem Port** to read from the Serial Monitor
 1. Open the Arduino IDE for RePhone, click on the **Tools** menu and select:
     * _RePhone_ under the **Board** sub-menu
-    * the port number corresponding to _MTK USB Modem Port_ in the **Port** sub-menu
+    ![Select RePhone Board](https://raw.githubusercontent.com/SeeedDocument/Arduino_IDE_for_RePhone_Kit/master/img/Arduino_IDE_for_RePhone_Board.png)
+    * _COMX_ the port number corresponding to _MTK USB Debug Port_ in the **Port** sub-menu
+    ![Select Debug Port](https://raw.githubusercontent.com/SeeedDocument/Arduino_IDE_for_RePhone_Kit/master/img/Arduino_IDE_for_RePhone_Debug_Port.png)
 1. Click on the **File** menu and select the sketch **“rephone_helloworld”** inside the **Sketchbook** sub-menu
 1. **Upload** the sketch by clicking on the upload icon
 1. When **Done uploading** click on the **Tools** menu again and select:
-    * the port number corresponding to MTK USB Debug Port in the Port sub-menu
+    * _COMX_ the port number corresponding to MTK USB Modem Port in the Port sub-menu
 1. Open the **Serial Monitor** to read the “Hello World” message printed by the Xadow GSM+BLE module
 
 ### 3. Ready to GO!
