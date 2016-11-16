@@ -20,7 +20,7 @@ Before we start this tutorial, it could take between 20-30 minutes to complete a
 1. Open the Arduino IDE for RePhone, click on the **Tools** menu and select:
     * _RePhone_ under the **Board** sub-menu
     ![Select RePhone Board](https://lh4.googleusercontent.com/5irASZ3I2j9qfZrUx_Dq8-tiwS-jk5hyzNq6WolR7qYZ_PaYTwS-fZ8lEpZEtdbBQOV3I0xfZIKtK7w=w2880-h1552)
-    * _COM5_ (or the port number corresponding to _MTK USB Debug Port_) in the **Port** submenu
+    * _COM5_ (or the port number corresponding to _MTK USB Debug Port_) in the **Port** sub-menu<br/>
     ![Select Debug Port](https://lh3.googleusercontent.com/Kqu0DpYXVIHKcVudiy99QvX2D-5V-AtoeWA-RR4orFwNU8KQZjpMICW3gnEMAxUe4LhBGWaweTdTF4k=w2880-h1552)
 1. Click on the **File** menu and select the sketch **“rephone_helloworld”** inside the **Sketchbook** sub-menu
 1. **Upload** the sketch by clicking on the upload icon
