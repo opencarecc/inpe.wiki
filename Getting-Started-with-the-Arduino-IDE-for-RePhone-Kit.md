@@ -12,17 +12,16 @@ Before we start this tutorial, it could take between 20-30 minutes to complete a
 1. Extract the content of the InPe’ repository ZIP and copy the content of the **"software"** folder inside the **"Arduino"** folder in your Windows user's **"Documents"** folder  
     * If there’s no Arduino folder inside your Windows user's Documents folder, please create one and name it “Arduino”
 1. Be sure your Xadow GSM+BLE module is connected to your computer via the micro USB cable and to the LiPo battery, it's turned on and NOT in storage mode [[http://wiki.seeed.cc/Xadow_GSMPlusBLE/#operating-mode](http://wiki.seeed.cc/Xadow_GSMPlusBLE/#operating-mode)]
-![Operating Mode / Mass storage Mode](https://lh6.googleusercontent.com/Xx7t1BPTUFoH3_r52Mjy8isuXvLexMX89cIrB7LopWRWGrMc-DQaJ1-anGshmRltZ-RXaMX40OlHrJw=w2880-h1552)
-1. Open **Device Manager** (in **Control Panel**) and check the name of the ports used by Xadow GSM+BLE module, as shown in
-    ![Flash/Debug Mode](https://lh3.googleusercontent.com/RmOmrBGuqV6VfohP_nNoTg7roNDZwnbV_37ByarDPTBgNrVjh9-2Vg77bCn0lvZ13VF3DbMocVJ2EC4=w2880-h1552)
-    [http://wiki.seeed.cc/Xadow_GSMPlusBLE/#flashdebug-mode](http://wiki.seeed.cc/Xadow_GSMPlusBLE/#flashdebug-mode)
+![Operating / Mass Storage Mode](https://lh5.googleusercontent.com/aOoaXSKVrkxefCDaFxtcMJykCbvKjMrfxljWc-cz5Mi70wyn24CA_3H-F4Oicpa_B2bTAXRRkiYCUuc=w2880-h1552)
+1. Open **Device Manager** (in **Control Panel**) and check the name of the ports used by Xadow GSM+BLE module [http://wiki.seeed.cc/Xadow_GSMPlusBLE/#flashdebug-mode](http://wiki.seeed.cc/Xadow_GSMPlusBLE/#flashdebug-mode)
+![Flash/Debug Mode](https://lh6.googleusercontent.com/6TpiyGEsZfhKSKR3vM5TMmp7bjw9D_xnm7IaqiKMetk8oMc_7anRsliMbuKd4OVfiQ6oI-FdLoVQGI0=w2880-h1552)
     * _Always select **MTK USB Debug Port** to upload the code_
     * _Select **MTK USB Modem Port** to read from the Serial Monitor_
 1. Open the Arduino IDE for RePhone, click on the **Tools** menu and select:
     * _RePhone_ under the **Board** sub-menu
-    ![Select RePhone Board](https://lh6.googleusercontent.com/0melEDmnIAu9YwAIH7Xeo-L6OUErP5CgQfC3aXxW_RWcVXzb0LmRcqVi3YXRj_7btC702FNt-sxujcs=w2880-h1552)
+![Select RePhone Board](https://lh4.googleusercontent.com/5irASZ3I2j9qfZrUx_Dq8-tiwS-jk5hyzNq6WolR7qYZ_PaYTwS-fZ8lEpZEtdbBQOV3I0xfZIKtK7w=w2880-h1552)
     * _COM5_ (or the port number corresponding to _MTK USB Debug Port_) in the **Port** sub-menu
-    ![Select Debug Port](https://lh5.googleusercontent.com/ozxVUH_h2sE1I_dWx0VJNlJZ-m2rtEObSg9_xzNLqM7RGgoPhOe3NTGABYsBYeolVzd44WUvC4R0kpM=w2880-h1552)
+![Select Debug Port](https://lh3.googleusercontent.com/Kqu0DpYXVIHKcVudiy99QvX2D-5V-AtoeWA-RR4orFwNU8KQZjpMICW3gnEMAxUe4LhBGWaweTdTF4k=w2880-h1552)
 1. Click on the **File** menu and select the sketch **“rephone_helloworld”** inside the **Sketchbook** sub-menu
 1. **Upload** the sketch by clicking on the upload icon
 1. When **Done uploading** click on the **Tools** menu again and select:
