@@ -13,18 +13,18 @@ Before we start this tutorial, it could take between 20-30 minutes to complete a
     * If there’s no Arduino folder inside your Windows user's Documents folder, please create one and call it “Arduino”
 1. Be sure your Xadow GSM+BLE module is connected to your computer via the micro USB cable and to the LiPo battery, it's turned on and NOT in storage mode [[http://wiki.seeed.cc/Xadow_GSMPlusBLE/#operating-mode](http://wiki.seeed.cc/Xadow_GSMPlusBLE/#operating-mode)]
 ![Operating Mode / Mass storage Mode](https://raw.githubusercontent.com/SeeedDocument/Xadow_GSM-BLE/master/image/Operating_mode.png)
+1. Open **Device Manager** (in Control Panel) and check the number of the ports used by Xadow GSM+BLE module, as shown in
+    ![Flash/Debug Mode](https://raw.githubusercontent.com/SeeedDocument/Xadow_GSM-BLE/master/image/Check_ports.png)
+    [http://wiki.seeed.cc/Xadow_GSMPlusBLE/#flashdebug-mode](http://wiki.seeed.cc/Xadow_GSMPlusBLE/#flashdebug-mode)
+    * Always select **MTK USB Modem Port** to upload the code
+    * Select **MTK USB Debug Port** to read from the Serial Monitor
 1. Open the Arduino IDE for RePhone, click on the **Tools** menu and select:
     * _RePhone_ under the **Board** sub-menu
-    * _COM5_ under the **Port** sub-menu
-        * If you can’t see a COM5 please open **Device Manager** (under Control Panel) and check the number of your ports as shown in
-        ![Flash/Debug Mode](https://raw.githubusercontent.com/SeeedDocument/Xadow_GSM-BLE/master/image/Check_ports.png)
-        [http://wiki.seeed.cc/Xadow_GSMPlusBLE/#flashdebug-mode](http://wiki.seeed.cc/Xadow_GSMPlusBLE/#flashdebug-mode)
-            * Always select MTK USB Modem Port to upload the code
-            * Select MTK USB Debug Port to read from the Serial Monitor
+    * the port number corresponding to _MTK USB Modem Port_ in the **Port** sub-menu
 1. Click on the **File** menu and select the sketch **“rephone_helloworld”** inside the **Sketchbook** sub-menu
 1. **Upload** the sketch by clicking on the upload icon
 1. When **Done uploading** click on the **Tools** menu again and select:
-    * _COM4_ under the **Port** sub-menu
+    * the port number corresponding to MTK USB Debug Port in the Port sub-menu
 1. Open the **Serial Monitor** to read the “Hello World” message printed by the Xadow GSM+BLE module
 
 ### 3. Ready to GO!
