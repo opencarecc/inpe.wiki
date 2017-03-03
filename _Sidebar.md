@@ -1,6 +1,5 @@
 * [INDEX](https://github.com/opencarecc/inpe/wiki)
 * [System Requirements and BOM](https://github.com/opencarecc/inpe/wiki/System-Requirements-and-BOM)
-* [Getting Started with the Arduino IDE for RePhone Kit](https://github.com/opencarecc/inpe/wiki/Getting-Started-with-the-Arduino-IDE-for-RePhone-Kit)
 * [Getting Started](https://github.com/opencarecc/inpe/wiki/Getting-Started-with-the-Arduino-IDE-for-RePhone-Kit)
     * [Installation](https://github.com/opencarecc/inpe/wiki/Getting-Started-with-the-Arduino-IDE-for-RePhone-Kit#1-installation)
     * [Upload test](https://github.com/opencarecc/inpe/wiki/Getting-Started-with-the-Arduino-IDE-for-RePhone-Kit#2-upload-test)
