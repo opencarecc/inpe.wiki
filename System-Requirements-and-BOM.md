@@ -1,4 +1,4 @@
-###Hardware BOM
+### Hardware BOM
 * Xadow GSM+BLE w/ antenna [http://wiki.seeed.cc/Xadow_GSMPlusBLE/]
 * Xadow 1.54” Touchscreen [http://wiki.seeed.cc/Xadow_1.54_inch_Touchscreen/]
 * Xadow Audio [http://wiki.seeed.cc/Xadow_Audio/]
@@ -8,7 +8,7 @@
 * _[Casing material info coming soon...]_
 
 
-###Software Requirements
+### Software Requirements
 Besides different options for the Development Environment for RePhone, and besides some of them being more effective and powerful and supported than others (writing code directly in C++ for instance), we decided to use the _Arduino IDE for RePhone Kit_ to lower the entry barrier and make InPe' available to a wider audience of developers.
 
 To upload and use the InPe' firmware you will need:
