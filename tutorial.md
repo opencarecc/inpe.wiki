@@ -21,8 +21,6 @@ http://wiki.seeed.cc/Xadow_Basic_Sensors/
 LiPo battery 520mAh (or higher...)
 
 
-
-
 ## Install Arduino
 Install last version of Arduino from Arduino website www.arduino.cc. An old version should work too.
 
@@ -85,10 +83,10 @@ Note that AppData is an hidden folder. You can move the libraries in ...\Documen
 From the Arduino Menu path sketch->include library -> add zip library add also the  LCFileExt.zip attached here. You can also add it in existing library folder.
 
 
-Sketch di InPe
+## Sketch di InPe ~DA RISOLVERE~
 ...
 
-3D printed case
+## 3D printed case
 You need certainly a watch case to use the InPe device. So you have different choices, you can choose between a 3D printed case or a simpler fabric one.
 Let’s start with the 3D printed case. It’s made by six different parts, overlapped to form a small box, which is inserted in a rubber container shaped to rest on your wrist or on a belt.
 Here you can see the six parts, for eachone is pointed out the front and the rear face.
@@ -97,16 +95,12 @@ Then you can see a 3D view of the stacking order.
 
 To understand how to insert the RePhone parts inside the 3D printed layers, and how to connect them look the following scheme.
 
-
-
-
-
 The rubber external case is made with a special material.
 
-
-Fabric wrist case
+## Fabric wrist case ~ DA COMPLETARE ~
 ...
-Set up InPe
+
+## Set up InPe
 If you have already uploaded the software, you only need to connect the USb cable to charge battery.
 
 To set up the paramenters and the telephone number you can use the InPe touchscreen.
