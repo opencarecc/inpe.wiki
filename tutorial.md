@@ -8,7 +8,7 @@ You can build this awesome futuristic guardian by yourself, following this simpl
 Here is a list of the material you need for this project. Then you’ll find instructions to create your own watch case with a 3D printer.
 
 Xadow GSM+BLE w/ antenna
-http://wiki.seeed.cc/Xadow_GSMPlusBLE/
+>http://wiki.seeed.cc/Xadow_GSMPlusBLE/
 Xadow 1.54” Touchscreen
 http://wiki.seeed.cc/Xadow_1.54_inch_Touchscreen/
 Xadow Audio
