@@ -1,4 +1,4 @@
-# InPe tutorial ∽ build your own safeguard watch ∼
+# InPe tutorial _∽build your own safeguard watch~_
 ## Introduction
 Imagine a small device which monitors your balance, position, and take note of bumps and hits. If it detects a frightful circumstance it calls for help!
 
