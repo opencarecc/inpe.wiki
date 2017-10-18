@@ -4,7 +4,7 @@ Imagine a small device which monitors your balance, position, and take note of b
 
 
 You can build this awesome futuristic guardian by yourself, following this simple guide.
-BOM
+### BOM
 Here is a list of the material you need for this project. Then you’ll find instructions to create your own watch case with a 3D printer.
 
 Xadow GSM+BLE w/ antenna 
