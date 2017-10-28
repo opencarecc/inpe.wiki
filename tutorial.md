@@ -34,24 +34,24 @@ Then go on Tools->Board->Boards Manager... and select
 
 Type “rephone” And choose the one with MT2502 chip, which is the same of your rephone (you should read it on the IC).
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37740373966/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4451/37740373966_2ecee71f60_q.jpg" width="150" height="150" alt="InPe&#x27; tutorial pictures">
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37740373966/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4451/37740373966_87a8688058_o.png" width="441" height="411" alt="InPe&#x27; tutorial pictures">
 
 Go back on Tools->Boards and now choose the Rephone board from the last positions of the list
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506044/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4507/37079506044_918ed9e015_q.jpg" width="150" height="150" alt="InPe&#x27; tutorial pictures">
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506044/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4507/37079506044_b1bd0c0a22_o.png" width="712" height="503" alt="InPe&#x27; tutorial pictures">
 
 ## Install MTK driver
 Install the MTK Driver attached in the .ZIP file. Then connect the battery to your rephone, turn it on, and connect it to your computer with the USB cable. You should see COM ports in device manager of your Windows.
 If something doesn’t work, look for the solution following the steps on this Seeed page: [[http://wiki.seeed.cc/Arduino_IDE_for_RePhone_Kit/]]
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936094418/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4509/23936094418_746788e41b_q.jpg" width="150" height="150" alt="InPe&#x27; tutorial pictures">
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505894/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4479/37079505894_322149984e_o.png" width="446" height="466" alt="InPe&#x27; tutorial pictures">
 
 ## Flash the firmware 
 You need now to install the firmware on your RePhone, so to use the Arduino IDE. 
 Disconnect your RePhone from the PC and turn it off (press and hold the power button).
 Extract the .ZIP file and run FirmwareUpdater.exe, be sure the selected platform is “RePhone” (if not, click “Others” and locate firmware\LinkIt_Device\RePhone\W15.19.p2-uart\SEEED02A_DEMO_BB.cfg ) then click the big green button (which is for “downoad”).
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505714/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4510/37079505714_88c1772275_q.jpg" width="150" height="150" alt="InPe&#x27; tutorial pictures">
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505714/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4510/37079505714_a5427d5ebc_o.png" width="693" height="429" alt="InPe&#x27; tutorial pictures">
 
 Now you will be asked to connect your RePhone to PC via USB cable, make sure your RePhone has been turned OFF and a functional battery is powering the device.
 Wait until the downloading finishes. This might take about one minute, so it may remain stuck at 50% for quite a while, please be patient.
@@ -61,34 +61,40 @@ If something goes wrong or if you need more details follow instructions on [[htt
 ## Test your Rephone
 It’s time to test your RePhone with the usual “Hello World!” code. Press and hold the power key for 2 seconds to turn on the device (LED indicator shows GREEN). In the Windows Device Manager you see the COM ports as before,  MTK USB Debug Port is used for uploading code, MTK USB Modem Port is used for logs, like printing messages in the serial monitor with Serial.println().
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505554/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4503/37079505554_e5d6e9484e_q.jpg" width="150" height="150" alt="InPe&#x27; tutorial pictures">
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505554/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4503/37079505554_e5d63c55b6_o.png" width="588" height="467" alt="InPe&#x27; tutorial pictures">
 
 On the Arduino IDE window, click Tool => Port, select MTK USB Debug Port, which is in our case number 13, but you could have a different port. 
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936094418/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4509/23936094418_746788e41b_q.jpg" width="150" height="150" alt="InPe&#x27; tutorial pictures">
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936094418/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4509/23936094418_68ddc05552_o.png" width="733" height="443" alt="InPe&#x27; tutorial pictures">
 
 Now copy the following code to your Arduino IDE:
 
 
-// hello world for test RePhone
-// loovee@10-18-2015
-void setup() {
+    // hello world for test RePhone
+    // loovee@10-18-2015
+    void setup() {
     Serial.begin(115200);
-}
-void loop() {
+    }
+    void loop() {
     // put your main code here, to run repeatedly:
     Serial.println("Hello World, Hello RePhone!");
     delay(100);
-}
+    }
 
 Now press the Upload button to upload the code to your RePhone. You will see the Done uploading when the code is successfully uploaded.
 
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505484/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4473/37079505484_66112b4e30_o.png" width="603" height="494" alt="InPe&#x27; tutorial pictures">
+
 RePhone uses different COM ports for uploading and logs, so we need now to switch the selected COM Port to MTK USB Modem Port (number 14 in this case). Then open the Serial Monitor, you should read the greeting message from RePhone.
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505454/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4449/37079505454_14324d02a7_o.png" width="721" height="510" alt="InPe&#x27; tutorial pictures">
 
 ## Other examples
 You can play with other examples, which have already been uploaded in Arduino with the driver. You can find them under File->Examples
 
-Anyway you can download them from: http://wiki.seeed.cc/Arduino_IDE_for_RePhone_Kit/
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936094358/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4508/23936094358_4cd1178162_o.png" width="651" height="542" alt="InPe&#x27; tutorial pictures">
+
+Anyway you can download them from: [[http://wiki.seeed.cc/Arduino_IDE_for_RePhone_Kit/]]
 Copy the folder in ...\Documents\Arduino to let Arduino find them.
 Other libraries
 Libraries for RePhone are already installled, anyway you find them in:
@@ -96,6 +102,7 @@ C:\Users\”user_name”\AppData\Local\Arduino15\packages\Seeeduino\hardware\Rep
 Note that AppData is an hidden folder. You can move the libraries in ...\Documents\Arduino\libraries if Arduino doesn’t see them.
 From the Arduino Menu path sketch->include library -> add zip library add also the  LCFileExt.zip attached here. You can also add it in existing library folder.
 
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505334/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4490/37079505334_12958394ce_o.png" width="616" height="482" alt="InPe&#x27; tutorial pictures">
 
 ## Sketch di InPe ~DA RISOLVERE~
 ...
@@ -104,17 +111,41 @@ From the Arduino Menu path sketch->include library -> add zip library add also t
 You need certainly a watch case to use the InPe device. So you have different choices, you can choose between a 3D printed case or a simpler fabric one.
 Let’s start with the 3D printed case. It’s made by six different parts, overlapped to form a small box, which is inserted in a rubber container shaped to rest on your wrist or on a belt.
 Here you can see the six parts, for eachone is pointed out the front and the rear face.
- 
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37740374076/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4475/37740374076_2ea7636cd6_c.jpg" width="727" height="800" alt="InPe&#x27; tutorial pictures">
+
 Then you can see a 3D view of the stacking order.
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789079731/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4502/37789079731_4f4d9c0bbf_c.jpg" width="800" height="798" alt="InPe&#x27; tutorial pictures">
 
 To understand how to insert the RePhone parts inside the 3D printed layers, and how to connect them look the following scheme.
 
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506214/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4450/37079506214_7d3af1d201.jpg" width="500" height="499" alt="InPe&#x27; tutorial pictures">
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506194/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4486/37079506194_41bef13245.jpg" width="500" height="490" alt="InPe&#x27; tutorial pictures">
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080031/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4446/37789080031_11a7cd6ea3.jpg" width="500" height="455" alt="InPe&#x27; tutorial pictures">
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936095528/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4476/23936095528_70439016f6.jpg" width="500" height="424" alt="InPe&#x27; tutorial pictures">
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080661/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4509/37789080661_40702af873.jpg" width="500" height="406" alt="InPe&#x27; tutorial pictures">
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936095418/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4466/23936095418_21cca23271.jpg" width="500" height="454" alt="InPe&#x27; tutorial pictures">
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080221/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4473/37789080221_0b30e9c467.jpg" width="500" height="443" alt="InPe&#x27; tutorial pictures">
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080421/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4461/37789080421_98690f451d.jpg" width="500" height="432" alt="InPe&#x27; tutorial pictures">
+
 The rubber external case is made with a special material.
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505194/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4495/37079505194_6d5459f47a.jpg" width="500" height="498" alt="InPe&#x27; tutorial pictures">
 
 ## Fabric wrist case ~ DA COMPLETARE ~
 ...
 
 ## Set up InPe
 If you have already uploaded the software, you only need to connect the USb cable to charge battery.
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936093218/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4507/23936093218_976c900d54.jpg" width="500" height="393" alt="InPe&#x27; tutorial pictures">
 
 To set up the paramenters and the telephone number you can use the InPe touchscreen.
