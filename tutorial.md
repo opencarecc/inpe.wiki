@@ -17,6 +17,8 @@ Here is a list of the material you need for this project. Then you’ll find ins
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789081001/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4467/37789081001_55f4fe5743_z.jpg" width="640" height="427" alt="InPe&#x27; tutorial pictures">
 
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37740374546/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4462/37740374546_7e22f14f7b_z.jpg" width="640" height="487" alt="InPe&#x27; tutorial pictures">
+
 ## Install Arduino
 Install last version of Arduino from Arduino website www.arduino.cc. An old version should work too.
 
