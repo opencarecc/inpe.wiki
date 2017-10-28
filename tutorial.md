@@ -2,8 +2,6 @@
 ## Introduction
 Imagine a small device which monitors your balance, position, and take note of bumps and hits. If it detects a frightful circumstance it calls for help!
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506144/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4477/37079506144_8b1638a0ab_z.jpg" width="640" height="445" alt="InPe&#x27; tutorial pictures"></a>
-
 You can build this awesome futuristic guardian by yourself, following this simple guide.
 ### BOM
 Here is a list of the material you need for this project. Then you’ll find instructions to create your own watch case with a 3D printer.
@@ -23,6 +21,8 @@ LiPo battery 520mAh (or higher...)
 
 ## Install Arduino
 Install last version of Arduino from Arduino website www.arduino.cc. An old version should work too.
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506144/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4477/37079506144_8b1638a0ab_z.jpg" width="640" height="445" alt="InPe&#x27; tutorial pictures"></a>
 
 ## Install the board
 After installing Arduino open it, go in the “Preferences” window, copy this link: “https://raw.githubusercontent.com/Seeed-Studio/Seeed_Platform/master/package_seeeduino_boards_index.json” and paste it in the “Additional Boards Manager URL” form in Arduino settings.
