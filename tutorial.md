@@ -30,6 +30,8 @@ After installing Arduino open it, go in the “Preferences” window, copy this 
 Then go on Tools->Board->Boards Manager... and select 
 “RePhone MT2502”
 
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506044/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4507/37079506044_918ed9e015_z.jpg" width="640" height="452" alt="InPe&#x27; tutorial pictures">
+
 Type “rephone” And choose the one with MT2502 chip, which is the same of your rephone (you should read it on the IC).
 
 Go back on Tools->Boards and now choose the Rephone board from the last positions of the list
