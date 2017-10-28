@@ -71,7 +71,6 @@ On the Arduino IDE window, click Tool => Port, select MTK USB Debug Port, which 
 
 Now copy the following code to your Arduino IDE:
 
-
     // hello world for test RePhone
     // loovee@10-18-2015
     void setup() {
@@ -122,7 +121,10 @@ Then you can see a 3D view of the stacking order.
 
 To understand how to insert the RePhone parts inside the 3D printed layers, and how to connect them look the following scheme.
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506194/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4486/37079506194_41bef13245.jpg" width="500" height="490" alt="InPe&#x27; tutorial pictures">
+<table border="0">
+<tr> <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506214/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4450/37079506214_7d3af1d201_m.jpg" width="240" height="240" alt="InPe&#x27; tutorial pictures"> <td> <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506194/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4486/37079506194_41bef13245_m.jpg" width="240" height="235" alt="InPe&#x27; tutorial pictures">
+ </tr>
+</table>
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080031/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4446/37789080031_11a7cd6ea3.jpg" width="500" height="455" alt="InPe&#x27; tutorial pictures">
 
