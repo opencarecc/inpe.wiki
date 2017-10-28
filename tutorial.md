@@ -34,28 +34,41 @@ Then go on Tools->Board->Boards Manager... and select
 
 Type “rephone” And choose the one with MT2502 chip, which is the same of your rephone (you should read it on the IC).
 
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37740373966/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4451/37740373966_2ecee71f60_q.jpg" width="150" height="150" alt="InPe&#x27; tutorial pictures">
+
 Go back on Tools->Boards and now choose the Rephone board from the last positions of the list
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506044/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4507/37079506044_918ed9e015_q.jpg" width="150" height="150" alt="InPe&#x27; tutorial pictures">
 
 ## Install MTK driver
 Install the MTK Driver attached in the .ZIP file. Then connect the battery to your rephone, turn it on, and connect it to your computer with the USB cable. You should see COM ports in device manager of your Windows.
-If something doesn’t work, look for the solution following the steps on this Seeed page: http://wiki.seeed.cc/Arduino_IDE_for_RePhone_Kit/
+If something doesn’t work, look for the solution following the steps on this Seeed page: [[http://wiki.seeed.cc/Arduino_IDE_for_RePhone_Kit/]]
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936094418/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4509/23936094418_746788e41b_q.jpg" width="150" height="150" alt="InPe&#x27; tutorial pictures">
 
 ## Flash the firmware 
 You need now to install the firmware on your RePhone, so to use the Arduino IDE. 
 Disconnect your RePhone from the PC and turn it off (press and hold the power button).
 Extract the .ZIP file and run FirmwareUpdater.exe, be sure the selected platform is “RePhone” (if not, click “Others” and locate firmware\LinkIt_Device\RePhone\W15.19.p2-uart\SEEED02A_DEMO_BB.cfg ) then click the big green button (which is for “downoad”).
 
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505714/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4510/37079505714_88c1772275_q.jpg" width="150" height="150" alt="InPe&#x27; tutorial pictures">
+
 Now you will be asked to connect your RePhone to PC via USB cable, make sure your RePhone has been turned OFF and a functional battery is powering the device.
 Wait until the downloading finishes. This might take about one minute, so it may remain stuck at 50% for quite a while, please be patient.
 In the Complete page click OK to finish the firmware update.
-If something goes wrong or if you need more details follow instructions on http://wiki.seeed.cc/Arduino_IDE_for_RePhone_Kit/
+If something goes wrong or if you need more details follow instructions on [[http://wiki.seeed.cc/Arduino_IDE_for_RePhone_Kit/]]
 
 ## Test your Rephone
 It’s time to test your RePhone with the usual “Hello World!” code. Press and hold the power key for 2 seconds to turn on the device (LED indicator shows GREEN). In the Windows Device Manager you see the COM ports as before,  MTK USB Debug Port is used for uploading code, MTK USB Modem Port is used for logs, like printing messages in the serial monitor with Serial.println().
 
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505554/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4503/37079505554_e5d6e9484e_q.jpg" width="150" height="150" alt="InPe&#x27; tutorial pictures">
+
 On the Arduino IDE window, click Tool => Port, select MTK USB Debug Port, which is in our case number 13, but you could have a different port. 
 
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936094418/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4509/23936094418_746788e41b_q.jpg" width="150" height="150" alt="InPe&#x27; tutorial pictures">
+
 Now copy the following code to your Arduino IDE:
+
 
 // hello world for test RePhone
 // loovee@10-18-2015
