@@ -2,22 +2,18 @@
 ## Introduction
 Imagine a small device which monitors your balance, position, and take note of bumps and hits. If it detects a frightful circumstance it calls for help!
 
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936095078/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4450/23936095078_2f8e3c8f05_z.jpg" width="640" height="480" alt="InPe&#x27; tutorial pictures"></a>
+
 You can build this awesome futuristic guardian by yourself, following this simple guide.
 ### BOM
 Here is a list of the material you need for this project. Then you’ll find instructions to create your own watch case with a 3D printer.
 
-Xadow GSM+BLE w/ antenna
->http://wiki.seeed.cc/Xadow_GSMPlusBLE/
-Xadow 1.54” Touchscreen
-http://wiki.seeed.cc/Xadow_1.54_inch_Touchscreen/
-Xadow Audio
-http://wiki.seeed.cc/Xadow_Audio/
-Xadow GPSv2
-http://wiki.seeed.cc/Xadow_GPS_V2/
-Xadow Basic Sensors
-http://wiki.seeed.cc/Xadow_Basic_Sensors/
-LiPo battery 520mAh (or higher...)
-
+* Xadow GSM+BLE w/ antenna [[http://wiki.seeed.cc/Xadow_GSMPlusBLE/]]
+* Xadow 1.54” Touchscreen [[http://wiki.seeed.cc/Xadow_1.54_inch_Touchscreen/]]
+* Xadow Audio [[http://wiki.seeed.cc/Xadow_Audio/]]
+* Xadow GPSv2 [[http://wiki.seeed.cc/Xadow_GPS_V2/]]
+* Xadow Basic Sensors [[http://wiki.seeed.cc/Xadow_Basic_Sensors/]]
+* LiPo battery 520mAh (or higher...)
 
 ## Install Arduino
 Install last version of Arduino from Arduino website www.arduino.cc. An old version should work too.
