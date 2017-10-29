@@ -1,3 +1,11 @@
-#_~ Build The Rampette Device ~_
+# ~ Build The Rampette Device ~
 
 A solution for disabled persons accessibility to shops and buildings where presence of an operator is needed, could be this electronic project. Actually you can adapt the same concept to many different issues, like being on call for your son, or knew when your pet is coming back to home.
+
+# B.O.M.
+
+On Adafruit IoT online shop [[https://www.adafruit.com/category/342]] you can buy the components to assemble the kit
+
+    * ADAFRUIT FEATHER 32U4 RFM95 LORA RADIO [[https://www.adafruit.com/product/3078]]
+    * ADAFRUIT FEATHER M0 BLUEFRUIT LE [[https://www.adafruit.com/product/2995]]
+    * ADAFRUIT LORA RADIO FEATHERWING - RFM95W [[https://www.adafruit.com/product/3231]]
