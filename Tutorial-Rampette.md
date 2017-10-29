@@ -10,10 +10,11 @@ On Adafruit IoT online shop [[https://www.adafruit.com/category/342]] you can bu
 * ADAFRUIT LORA RADIO FEATHERWING - RFM95W [[https://www.adafruit.com/product/3231]]
 
 # Transmitter
-...
+
 <img src="https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/campanello_schematics.png" width="350">
 
 # Receiver
-...
+
 <img src="https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/receiver/ricevitore.png" width="750">
 
+...
