@@ -11,9 +11,9 @@ On Adafruit IoT online shop [[https://www.adafruit.com/category/342]] you can bu
 
 # Transmitter
 
-![](https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/campanello_schematics.png?raw=true)
+<img src="https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/campanello_schematics.png" width="350">
 
 # Receiver
 
-![](https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/receiver/ricevitore.png?raw=true)
+<img src="https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/receiver/ricevitore.png" width="750">
 
