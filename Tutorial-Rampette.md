@@ -8,7 +8,8 @@ On Adafruit IoT online shop [[https://www.adafruit.com/category/342]] you can bu
 * one ADAFRUIT FEATHER 32U4 RFM95 LORA RADIO [[https://www.adafruit.com/product/3078]]
 * one ADAFRUIT FEATHER M0 BLUEFRUIT LE [[https://www.adafruit.com/product/2995]]
 * one ADAFRUIT LORA RADIO FEATHERWING - RFM95W [[https://www.adafruit.com/product/3231]]
-The you also need some other more common components:
+
+Then you also need some other more common components:
 * a push-button suitable to be applied on the 3D printed case, or any push-button you would like to use if your case is different
 * a LED
 * two 220 ohm resistors 
