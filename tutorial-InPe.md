@@ -13,7 +13,7 @@ Here is a list of the material you need for this project. Then you’ll find ins
 * Xadow Audio [[http://wiki.seeed.cc/Xadow_Audio/]]
 * Xadow GPSv2 [[http://wiki.seeed.cc/Xadow_GPS_V2/]]
 * Xadow Basic Sensors [[http://wiki.seeed.cc/Xadow_Basic_Sensors/]]
-* LiPo battery 520mAh (or higher...)
+* LiPo battery 520mAh (or higher...) [[https://www.sparkfun.com/products/13854]]
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789081001/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4467/37789081001_55f4fe5743_z.jpg" width="640" height="427" alt="InPe&#x27; tutorial pictures">
 
