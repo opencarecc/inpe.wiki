@@ -7,3 +7,17 @@
     * [Tips and tricks](https://github.com/opencarecc/inpe/wiki/Getting-Started-with-the-Arduino-IDE-for-RePhone-Kit#4-tips-and-tricks)
 * [Test the hardware](https://github.com/opencarecc/inpe/wiki/Test-the-hardware)
     * [More stuff to play around with](https://github.com/opencarecc/inpe/wiki/Test-the-hardware#more-stuff-to-play-around-with)
+
+* [_∽build your own safeguard watch~_]
+* [Introduction](https://github.com/opencarecc/inpe/wiki/tutorial-InPe#introduction)
+* [BOM](https://github.com/opencarecc/inpe/wiki/tutorial-InPe#bom)
+* [Install Arduino](https://github.com/opencarecc/inpe/wiki/tutorial-InPe#install-arduino)
+* [Install the board](https://github.com/opencarecc/inpe/wiki/tutorial-InPe#install-the-board)
+* [Install MTK driver](https://github.com/opencarecc/inpe/wiki/tutorial-InPe#install-mtk-driver)
+* [Flash the firmware](https://github.com/opencarecc/inpe/wiki/tutorial-InPe#flash-the-firmware)
+* [Test your Rephone](https://github.com/opencarecc/inpe/wiki/tutorial-InPe#test-your-rephone)
+    * [Other examples](https://github.com/opencarecc/inpe/wiki/tutorial-InPe#other-examples)
+* [Sketch di InPe ~DA RISOLVERE](https://github.com/opencarecc/inpe/wiki/tutorial-InPe#sketch-di-inpe-da-risolvere)
+* [3D printed case](https://github.com/opencarecc/inpe/wiki/tutorial-InPe#3d-printed-case)
+* [Fabric wrist case ~ DA COMPLETARE](https://github.com/opencarecc/inpe/wiki/tutorial-InPe#fabric-wrist-case--da-completare-)
+* [Set up InPe](https://github.com/opencarecc/inpe/wiki/tutorial-InPe#set-up-inpe)
