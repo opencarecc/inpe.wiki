@@ -90,7 +90,7 @@ RePhone uses different COM ports for uploading and logs, so we need now to switc
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505454/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4449/37079505454_14324d02a7_o.png" width="721" height="510" alt="InPe&#x27; tutorial pictures">
 
-# Other examples
+## Other examples
 You can play with other examples, which have already been uploaded in Arduino with the driver. You can find them under File->Examples
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936094358/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4508/23936094358_4cd1178162_o.png" width="651" height="542" alt="InPe&#x27; tutorial pictures">
