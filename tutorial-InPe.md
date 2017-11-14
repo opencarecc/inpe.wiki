@@ -1,11 +1,11 @@
 # _∽build your own safeguard watch~_
-## Introduction
+# Introduction
 Imagine a small device which monitors your balance, position, and take note of bumps and hits. If it detects a frightful circumstance it calls for help!
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936095078/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4450/23936095078_2f8e3c8f05_z.jpg" width="640" height="480" alt="InPe&#x27; tutorial pictures"></a>
 
 You can build this awesome futuristic guardian by yourself, following this simple guide.
-### BOM
+# BOM
 Here is a list of the material you need for this project. Then you’ll find instructions to create your own watch case with a 3D printer.
 
 * Xadow GSM+BLE w/ antenna [[http://wiki.seeed.cc/Xadow_GSMPlusBLE/]]
@@ -19,12 +19,12 @@ Here is a list of the material you need for this project. Then you’ll find ins
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37740374546/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4462/37740374546_7e22f14f7b_z.jpg" width="640" height="487" alt="InPe&#x27; tutorial pictures">
 
-## Install Arduino
+# Install Arduino
 Install last version of Arduino from Arduino website www.arduino.cc. An old version should work too.
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506144/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4477/37079506144_8b1638a0ab_z.jpg" width="640" height="445" alt="InPe&#x27; tutorial pictures"></a>
 
-## Install the board
+# Install the board
 After installing Arduino open it, go in the “Preferences” window, copy this link: “https://raw.githubusercontent.com/Seeed-Studio/Seeed_Platform/master/package_seeeduino_boards_index.json” and paste it in the “Additional Boards Manager URL” form in Arduino settings.
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506114/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4480/37079506114_ba9e5168ba_z.jpg" width="640" height="586" alt="InPe&#x27; tutorial pictures">
@@ -42,13 +42,13 @@ Go back on Tools->Boards and now choose the Rephone board from the last position
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506044/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4507/37079506044_b1bd0c0a22_o.png" width="712" height="503" alt="InPe&#x27; tutorial pictures">
 
-## Install MTK driver
+# Install MTK driver
 Install the MTK Driver attached in the .ZIP file. Then connect the battery to your rephone, turn it on, and connect it to your computer with the USB cable. You should see COM ports in device manager of your Windows.
 If something doesn’t work, look for the solution following the steps on this Seeed page: [[http://wiki.seeed.cc/Arduino_IDE_for_RePhone_Kit/]]
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505894/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4479/37079505894_322149984e_o.png" width="446" height="466" alt="InPe&#x27; tutorial pictures">
 
-## Flash the firmware 
+# Flash the firmware 
 You need now to install the firmware on your RePhone, so to use the Arduino IDE. 
 Disconnect your RePhone from the PC and turn it off (press and hold the power button).
 Extract the .ZIP file and run FirmwareUpdater.exe, be sure the selected platform is “RePhone” (if not, click “Others” and locate firmware\LinkIt_Device\RePhone\W15.19.p2-uart\SEEED02A_DEMO_BB.cfg ) then click the big green button (which is for “downoad”).
@@ -60,7 +60,7 @@ Wait until the downloading finishes. This might take about one minute, so it may
 In the Complete page click OK to finish the firmware update.
 If something goes wrong or if you need more details follow instructions on [[http://wiki.seeed.cc/Arduino_IDE_for_RePhone_Kit/]]
 
-## Test your Rephone
+# Test your Rephone
 It’s time to test your RePhone with the usual “Hello World!” code. Press and hold the power key for 2 seconds to turn on the device (LED indicator shows GREEN). In the Windows Device Manager you see the COM ports as before,  MTK USB Debug Port is used for uploading code, MTK USB Modem Port is used for logs, like printing messages in the serial monitor with Serial.println().
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505554/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4503/37079505554_e5d63c55b6_o.png" width="588" height="467" alt="InPe&#x27; tutorial pictures">
@@ -90,7 +90,7 @@ RePhone uses different COM ports for uploading and logs, so we need now to switc
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505454/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4449/37079505454_14324d02a7_o.png" width="721" height="510" alt="InPe&#x27; tutorial pictures">
 
-## Other examples
+# Other examples
 You can play with other examples, which have already been uploaded in Arduino with the driver. You can find them under File->Examples
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936094358/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4508/23936094358_4cd1178162_o.png" width="651" height="542" alt="InPe&#x27; tutorial pictures">
@@ -105,10 +105,10 @@ From the Arduino Menu path sketch->include library -> add zip library add also t
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505334/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4490/37079505334_12958394ce_o.png" width="616" height="482" alt="InPe&#x27; tutorial pictures">
 
-## Sketch di InPe ~DA RISOLVERE~
+# Sketch di InPe ~DA RISOLVERE~
 ...
 
-## 3D printed case
+# 3D printed case
 You need certainly a watch case to use the InPe device. So you have different choices, you can choose between a 3D printed case or a simpler fabric one.
 Let’s start with the 3D printed case. It’s made by six different parts, overlapped to form a small box, which is inserted in a rubber container shaped to rest on your wrist or on a belt.
 Here you can see the six parts, for eachone is pointed out the front and the rear face.
@@ -142,10 +142,10 @@ The rubber external case is made with a special material.
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505194/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4495/37079505194_6d5459f47a.jpg" width="500" height="498" alt="InPe&#x27; tutorial pictures">
 
-## Fabric wrist case ~ DA COMPLETARE ~
+# Fabric wrist case ~ DA COMPLETARE ~
 ...
 
-## Set up InPe
+# Set up InPe
 If you have already uploaded the software, you only need to connect the USb cable to charge battery.
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936093218/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4507/23936093218_976c900d54.jpg" width="500" height="393" alt="InPe&#x27; tutorial pictures">
