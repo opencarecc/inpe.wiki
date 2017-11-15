@@ -8,7 +8,7 @@
 * [Test the hardware](https://github.com/opencarecc/inpe/wiki/Test-the-hardware)
     * [More stuff to play around with](https://github.com/opencarecc/inpe/wiki/Test-the-hardware#more-stuff-to-play-around-with)
 
-* [_∽build your own safeguard watch~_]
+* [_∽build your own safeguard watch~_](https://github.com/opencarecc/inpe/wiki/tutorial-InPe#introduction)
 * [Introduction](https://github.com/opencarecc/inpe/wiki/tutorial-InPe#introduction)
 * [BOM](https://github.com/opencarecc/inpe/wiki/tutorial-InPe#bom)
 * [Install Arduino](https://github.com/opencarecc/inpe/wiki/tutorial-InPe#install-arduino)
