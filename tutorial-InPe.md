@@ -110,12 +110,15 @@ From the Arduino Menu path sketch->include library -> add zip library add also t
 
 # 3D printed case
 You need certainly a watch case to use the InPe device. So you have different choices, you can choose between a 3D printed case or a simpler fabric one.
-Let’s start with the 3D printed case. It’s made by six different parts, overlapped to form a small box, which is inserted in a rubber container shaped to rest on your wrist or on a belt. This case if very though so it's suitable for children making sports.
+Let’s start with the 3D printed case. It’s made by six different parts, overlapped to form a small box, which is inserted in a rubber container shaped to rest on your wrist or on a belt. This case if very though so it's suitable for children making sports. You can download here the 3D models to upload on the printer.
+
+~INSERIRE LINK AL MODELLO 3D
+
 Here you can see the six parts, for each one is pointed out the front and the rear face.
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37740374076/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4475/37740374076_2ea7636cd6_c.jpg" width="727" height="800" alt="InPe&#x27; tutorial pictures">
 
-Then you can see a 3D view of the stacking order.
+You can see a 3D view of the stacking order.
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789079731/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4502/37789079731_4f4d9c0bbf_c.jpg" width="800" height="798" alt="InPe&#x27; tutorial pictures">
 
