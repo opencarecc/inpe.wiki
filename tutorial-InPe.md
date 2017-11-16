@@ -159,10 +159,20 @@ The external case is made with a special material. It's a rubber 3D printer fila
 
 <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505194/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4495/37079505194_6d5459f47a.jpg" width="500" height="498" alt="InPe&#x27; tutorial pictures"></kbd>
 
+Use a simple fabric band as bracelet, maybe a fabric wristband from a wristwatch.
+
 # Fabric wrist case ~ DA COMPLETARE ~
 ...
+The soft wrist case is made from the same rubber filament housed on a leather layer.
+Download here the 3D model and the dxf file of the leather piece.
+
+**~IL FILE DXF DEL TAGLIO~**
+
+Look how the two 3 printed parts appear while they are printed.
+<kbd><img src="https://github.com/opencarecc/inpe/blob/master/pictures/IMG_20171115_184903.jpeg" width="600"></kbd>
+
 INSERIRE DUE O TRE FOTO 
-IL FILE DXF DEL TAGLIO
+
 BREVE DESCRIZIONE DEL TIPO DI TESSUTO E SU COME AGGANCIARE COMPONENTI
 pREGI E DIFETTI DI UNA SCELTA DI TALE TIPO: LEGGEREZZA, FRAGILITA' ETC
 
