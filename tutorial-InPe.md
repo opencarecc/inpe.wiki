@@ -161,14 +161,16 @@ The external case is made with a special material. It's a rubber 3D printer fila
 
 Use a simple fabric band as bracelet, maybe a fabric wristband from a wristwatch.
 
-# Fabric wrist case ~ DA COMPLETARE ~
-...
-The soft wrist case is made from the same rubber filament housed on a leather layer.
-Download here the 3D model and the dxf file of the leather piece.
+# Fabric wrist case 
+
+**DA COMPLETARE**
+
+The soft wrist case is made from the same rubber filament of the shell you saw before, and housed on a leather layer.
+Download here the 3D model and the dxf file of the leather piece. Here is an image of the model.
 
 <kbd><img src="https://github.com/opencarecc/inpe/blob/master/pictures/Screen%20Shot%202017-11-15%20at%2020.33.19.png" width="600"></kbd>
 
-** → IL FILE DXF DEL TAGLIO **
+**IL FILE DXF DEL TAGLIO**
 
 Look how the two 3 printed parts appear while they are printed.
 
@@ -179,7 +181,7 @@ And the should attached together like in this image:
 <kbd><img src="https://github.com/opencarecc/inpe/blob/master/pictures/Screen%20Shot%202017-11-15%20at%2020.32.24.png" width="600"></kbd>
 
 
-** → INSERIRE DUE O TRE FOTO **
+**INSERIRE DUE O TRE FOTO**
 
 **BREVE DESCRIZIONE DEL TIPO DI TESSUTO E SU COME AGGANCIARE COMPONENTI**
 
