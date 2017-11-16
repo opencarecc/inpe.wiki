@@ -123,16 +123,18 @@ Look at this image to have a full visual of the six layers, for each one is poin
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37740374076/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4475/37740374076_2ea7636cd6_c.jpg" width="600" alt="InPe&#x27; tutorial pictures">
 
-You can see here a 3D view of the stacking order.
+You can see here a 3D view of the stacking order. Note also the name of the modules which have to be placed in each layer.
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789079731/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4502/37789079731_4f4d9c0bbf_c.jpg" width="600" alt="InPe&#x27; tutorial pictures">
 
-To understand how to insert the RePhone parts inside the 3D printed layers, and how to connect them, look at the following schematics.
+To better understand how to insert the RePhone parts inside the six 3D printed layers, and how to connect them, look at the following schematics. Note that schematic is made by two parts, one for each side of the case.
 
 <table border="0">
 <tr> <td> <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506214/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4450/37079506214_7d3af1d201_m.jpg" height="280" t="InPe&#x27; tutorial pictures"> <td> <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506194/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4486/37079506194_41bef13245_m.jpg" height="280" alt="InPe&#x27; tutorial pictures">
  </tr>
 </table>
+
+Indeed from the main module two different set of cables exit, and to each cable you have to connect some modules. These modules can be housed in the layers' recesses, with cables which pass through holes.
 
 <table border="0">
 <tr> <td> 
