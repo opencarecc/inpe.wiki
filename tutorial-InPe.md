@@ -116,16 +116,16 @@ Let’s start with the 3D printed case. It’s made by six different parts, over
 
 Here you can see the six parts, for each one is pointed out the front and the rear face.
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37740374076/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4475/37740374076_2ea7636cd6_c.jpg" width="727" height="800" alt="InPe&#x27; tutorial pictures">
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37740374076/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4475/37740374076_2ea7636cd6_c.jpg" width="600" alt="InPe&#x27; tutorial pictures">
 
 You can see a 3D view of the stacking order.
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789079731/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4502/37789079731_4f4d9c0bbf_c.jpg" width="800" height="798" alt="InPe&#x27; tutorial pictures">
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789079731/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4502/37789079731_4f4d9c0bbf_c.jpg" width="600" alt="InPe&#x27; tutorial pictures">
 
 To understand how to insert the RePhone parts inside the 3D printed layers, and how to connect them look the following scheme.
 
 <table border="0">
-<tr> <td> <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506214/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4450/37079506214_7d3af1d201_m.jpg" width="240" height="240" alt="InPe&#x27; tutorial pictures"> <td> <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506194/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4486/37079506194_41bef13245_m.jpg" width="240" height="235" alt="InPe&#x27; tutorial pictures">
+<tr> <td> <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506214/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4450/37079506214_7d3af1d201_m.jpg" width="300" height="300" alt="InPe&#x27; tutorial pictures"> <td> <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506194/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4486/37079506194_41bef13245_m.jpg" width="300" height="300" alt="InPe&#x27; tutorial pictures">
  </tr>
 </table>
 
