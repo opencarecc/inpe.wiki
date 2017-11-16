@@ -2,7 +2,7 @@
 # Introduction
 Imagine a small device which monitors your balance, position, and take note of bumps and hits. If it detects a frightful circumstance it calls for help!
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936095078/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4450/23936095078_2f8e3c8f05_z.jpg" width="640" height="480" alt="InPe&#x27; tutorial pictures"></a>
+<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936095078/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4450/23936095078_2f8e3c8f05_z.jpg" width="640" height="480" alt="InPe&#x27; tutorial pictures"></a></kbd>
 
 You can build this awesome futuristic guardian by yourself, following this simple guide.
 # BOM
@@ -15,9 +15,9 @@ Here is a list of the material you need for this project. Then you’ll find ins
 * Xadow Basic Sensors [[http://wiki.seeed.cc/Xadow_Basic_Sensors/]]
 * LiPo battery 520mAh (or higher...) [[https://www.sparkfun.com/products/13854]]
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789081001/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4467/37789081001_55f4fe5743_z.jpg" width="640" height="427" alt="InPe&#x27; tutorial pictures">
+<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789081001/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4467/37789081001_55f4fe5743_z.jpg" width="640" height="427" alt="InPe&#x27; tutorial pictures"></kbd>
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37740374546/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4462/37740374546_7e22f14f7b_z.jpg" width="640" height="487" alt="InPe&#x27; tutorial pictures">
+<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37740374546/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4462/37740374546_7e22f14f7b_z.jpg" width="640" height="487" alt="InPe&#x27; tutorial pictures"></kbd>
 
 # Install Arduino
 Install last version of Arduino from Arduino website www.arduino.cc. An old version should work too.
@@ -129,24 +129,24 @@ To understand how to insert the RePhone parts inside the 3D printed layers, and 
  </tr>
 </table>
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080031/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4446/37789080031_11a7cd6ea3.jpg" width="500" height="455" alt="InPe&#x27; tutorial pictures">
+<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080031/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4446/37789080031_11a7cd6ea3.jpg" width="500" height="455" alt="InPe&#x27; tutorial pictures"></kbd>
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936095528/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4476/23936095528_70439016f6.jpg" width="500" height="424" alt="InPe&#x27; tutorial pictures">
+<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936095528/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4476/23936095528_70439016f6.jpg" width="500" height="424" alt="InPe&#x27; tutorial pictures"></kbd>
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080661/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4509/37789080661_40702af873.jpg" width="500" height="406" alt="InPe&#x27; tutorial pictures">
+<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080661/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4509/37789080661_40702af873.jpg" width="500" height="406" alt="InPe&#x27; tutorial pictures"></kbd>
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936095418/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4466/23936095418_21cca23271.jpg" width="500" height="454" alt="InPe&#x27; tutorial pictures"> 
+<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936095418/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4466/23936095418_21cca23271.jpg" width="500" height="454" alt="InPe&#x27; tutorial pictures"></kbd>
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080221/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4473/37789080221_0b30e9c467.jpg" width="500" height="443" alt="InPe&#x27; tutorial pictures">
+<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080221/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4473/37789080221_0b30e9c467.jpg" width="500" height="443" alt="InPe&#x27; tutorial pictures"></kbd>
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080421/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4461/37789080421_98690f451d.jpg" width="500" height="432" alt="InPe&#x27; tutorial pictures">
+<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080421/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4461/37789080421_98690f451d.jpg" width="500" height="432" alt="InPe&#x27; tutorial pictures"></kbd>
 
 This external case is made with a special material. It's a rubber 3D printer filament, and you need some special skill to use it to make this 3D model, ask to someone for advices if it's your first time. Here is the 3D model.
 
 ~INSERIRE 3D MODEL CASE
 
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505194/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4495/37079505194_6d5459f47a.jpg" width="500" height="498" alt="InPe&#x27; tutorial pictures">
+<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505194/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4495/37079505194_6d5459f47a.jpg" width="500" height="498" alt="InPe&#x27; tutorial pictures"></kbd>
 
 # Fabric wrist case ~ DA COMPLETARE ~
 ...
@@ -159,7 +159,7 @@ pREGI E DIFETTI DI UNA SCELTA DI TALE TIPO: LEGGEREZZA, FRAGILITA' ETC
 # Set up InPe
 If you have already uploaded the software, you only need to connect the USb cable to charge battery.
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936093218/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4507/23936093218_976c900d54.jpg" width="500" height="393" alt="InPe&#x27; tutorial pictures">
+<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936093218/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4507/23936093218_976c900d54.jpg" width="500" height="393" alt="InPe&#x27; tutorial pictures"></kbd>
 
 To set up the paramenters and the telephone number you can use the InPe touchscreen.
 ...
