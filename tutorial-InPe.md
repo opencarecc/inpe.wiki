@@ -53,7 +53,7 @@ You need now to install the firmware on your RePhone, so to use the Arduino IDE.
 Disconnect your RePhone from the PC and turn it off (press and hold the power button).
 Extract the .ZIP file and run FirmwareUpdater.exe, be sure the selected platform is “RePhone” (if not, click “Others” and locate firmware\LinkIt_Device\RePhone\W15.19.p2-uart\SEEED02A_DEMO_BB.cfg ) then click the big green button (which is for “downoad”).
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505714/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4510/37079505714_a5427d5ebc_o.png" width="693" height="429" alt="InPe&#x27; tutorial pictures">
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505714/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4510/37079505714_a5427d5ebc_o.png" width="600" alt="InPe&#x27; tutorial pictures">
 
 Now you will be asked to connect your RePhone to PC via USB cable, make sure your RePhone has been turned OFF and a functional battery is powering the device.
 Wait until the downloading finishes. This might take about one minute, so it may remain stuck at 50% for quite a while, please be patient.
