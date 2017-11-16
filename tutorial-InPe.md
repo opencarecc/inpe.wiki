@@ -166,16 +166,24 @@ Use a simple fabric band as bracelet, maybe a fabric wristband from a wristwatch
 The soft wrist case is made from the same rubber filament housed on a leather layer.
 Download here the 3D model and the dxf file of the leather piece.
 
-**~IL FILE DXF DEL TAGLIO~**
+<kbd><img src="https://github.com/opencarecc/inpe/blob/master/pictures/Screen%20Shot%202017-11-15%20at%2020.33.19.png" width="600"></kbd>
+
+** → IL FILE DXF DEL TAGLIO **
 
 Look how the two 3 printed parts appear while they are printed.
+
 <kbd><img src="https://github.com/opencarecc/inpe/blob/master/pictures/IMG_20171115_184903.jpeg" width="600"></kbd>
 
-INSERIRE DUE O TRE FOTO 
+And the should attached together like in this image:
 
-BREVE DESCRIZIONE DEL TIPO DI TESSUTO E SU COME AGGANCIARE COMPONENTI
-pREGI E DIFETTI DI UNA SCELTA DI TALE TIPO: LEGGEREZZA, FRAGILITA' ETC
+<kbd><img src="https://github.com/opencarecc/inpe/blob/master/pictures/Screen%20Shot%202017-11-15%20at%2020.32.24.png" width="600"></kbd>
 
+
+** → INSERIRE DUE O TRE FOTO **
+
+**BREVE DESCRIZIONE DEL TIPO DI TESSUTO E SU COME AGGANCIARE COMPONENTI**
+
+**pREGI E DIFETTI DI UNA SCELTA DI TALE TIPO: LEGGEREZZA, FRAGILITA' ETC**
 
 # Set up InPe
 If you have already uploaded the software, you only need to connect the USb cable to charge battery.
@@ -183,8 +191,11 @@ If you have already uploaded the software, you only need to connect the USb cabl
 <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936093218/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4507/23936093218_976c900d54.jpg" width="500" height="393" alt="InPe&#x27; tutorial pictures"></kbd>
 
 To set up the paramenters and the telephone number you can use the InPe touchscreen.
+
 ...
-INSERIRE QUALCHE SCREENSHOT
-SPIEGARE IN POCHE PAROLE L'ALGORITMO DI RILEVAMENTO CADUTA
-SPIEGARE COME SETTARE DATA ORA, NUMERO DA AVVISARE E TIPO DI AVVISO
+**INSERIRE QUALCHE SCREENSHOT**
+
+**SPIEGARE IN POCHE PAROLE L'ALGORITMO DI RILEVAMENTO CADUTA**
+
+**SPIEGARE COME SETTARE DATA ORA, NUMERO DA AVVISARE E TIPO DI AVVISO**
 
