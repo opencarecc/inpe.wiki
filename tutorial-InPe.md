@@ -172,11 +172,11 @@ Download here the 3D model and the dxf file of the leather piece. Here is an ima
 
 **IL FILE DXF DEL TAGLIO**
 
-Look how the two 3 printed parts appear while they are printed.
+Look at the picture how two parts appear while they are 3D printed.
 
 <kbd><img src="https://github.com/opencarecc/inpe/blob/master/pictures/IMG_20171115_184903.jpeg" width="600"></kbd>
 
-And the should attached together like in this image:
+And they should be attached together like in this image, with a simple stitching or some studs.
 
 <kbd><img src="https://github.com/opencarecc/inpe/blob/master/pictures/Screen%20Shot%202017-11-15%20at%2020.32.24.png" width="600"></kbd>
 
