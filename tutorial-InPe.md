@@ -136,7 +136,7 @@ To understand how to insert the RePhone parts inside the 3D printed layers, and 
 
 <table border="0">
 <tr> <td> 
-<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080031/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4446/37789080031_11a7cd6ea3.jpg"  height="280" alt="InPe&#x27; tutorial pictures"></kbd> <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080661/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4509/37789080661_40702af873.jpg" height="280" alt="InPe&#x27; tutorial pictures"></kbd>
+<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080031/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4446/37789080031_11a7cd6ea3.jpg"   height="260" alt="InPe&#x27; tutorial pictures"></kbd> <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080661/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4509/37789080661_40702af873.jpg" height="260" alt="InPe&#x27; tutorial pictures"></kbd>
 </tr>
 </table>
 
