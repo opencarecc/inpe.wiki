@@ -130,18 +130,18 @@ You can see here a 3D view of the stacking order.
 To understand how to insert the RePhone parts inside the 3D printed layers, and how to connect them, look at the following schematics.
 
 <table border="0">
-<tr> <td> <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506214/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4450/37079506214_7d3af1d201_m.jpg" width="300" height="300" alt="InPe&#x27; tutorial pictures"> <td> <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506194/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4486/37079506194_41bef13245_m.jpg" width="300" height="300" alt="InPe&#x27; tutorial pictures">
+<tr> <td> <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506214/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4450/37079506214_7d3af1d201_m.jpg" height="280" t="InPe&#x27; tutorial pictures"> <td> <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079506194/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4486/37079506194_41bef13245_m.jpg" height="280" alt="InPe&#x27; tutorial pictures">
  </tr>
 </table>
 
 <table border="0">
 <tr> <td> 
-<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080031/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4446/37789080031_11a7cd6ea3.jpg" width="500" height="455" alt="InPe&#x27; tutorial pictures"></kbd> <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080661/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4509/37789080661_40702af873.jpg" width="500" height="406" alt="InPe&#x27; tutorial pictures"></kbd>
+<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080031/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4446/37789080031_11a7cd6ea3.jpg"  height="280" alt="InPe&#x27; tutorial pictures"></kbd> <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080661/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4509/37789080661_40702af873.jpg" height="280" alt="InPe&#x27; tutorial pictures"></kbd>
 </tr>
 </table>
 
 <table border="0">
-<tr> <td> <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936095418/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4466/23936095418_21cca23271.jpg" width="500" height="454" alt="InPe&#x27; tutorial pictures"></kbd> <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936095528/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4476/23936095528_70439016f6.jpg" width="500" height="424" alt="InPe&#x27; tutorial pictures"></kbd>
+<tr> <td> <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936095418/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4466/23936095418_21cca23271.jpg" height="280" alt="InPe&#x27; tutorial pictures"></kbd> <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936095528/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4476/23936095528_70439016f6.jpg" height="280" alt="InPe&#x27; tutorial pictures"></kbd>
 </tr>
 </table>
 
@@ -149,7 +149,7 @@ here is the prototype printed with red filament, of course you can choose a diff
 
 
 <table border="0">
-<tr> <td> <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080221/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4473/37789080221_0b30e9c467.jpg"  height="300" alt="InPe&#x27; tutorial pictures"></kbd> <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080421/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4461/37789080421_98690f451d.jpg"  height="300" alt="InPe&#x27; tutorial pictures"></kbd>
+<tr> <td> <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080221/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4473/37789080221_0b30e9c467.jpg"  height="280" alt="InPe&#x27; tutorial pictures"></kbd> <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080421/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4461/37789080421_98690f451d.jpg"  height="280" alt="InPe&#x27; tutorial pictures"></kbd>
 </tr>
 </table>
 
