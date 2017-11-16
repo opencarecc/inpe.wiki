@@ -134,17 +134,24 @@ To understand how to insert the RePhone parts inside the 3D printed layers, and 
  </tr>
 </table>
 
-<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080031/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4446/37789080031_11a7cd6ea3.jpg" width="500" height="455" alt="InPe&#x27; tutorial pictures"></kbd>
+<table border="0">
+<tr> <td> 
+<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080031/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4446/37789080031_11a7cd6ea3.jpg" width="500" height="455" alt="InPe&#x27; tutorial pictures"></kbd> <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080661/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4509/37789080661_40702af873.jpg" width="500" height="406" alt="InPe&#x27; tutorial pictures"></kbd>
+</tr>
+</table>
 
-<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080661/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4509/37789080661_40702af873.jpg" width="500" height="406" alt="InPe&#x27; tutorial pictures"></kbd>
-
-<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936095418/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4466/23936095418_21cca23271.jpg" width="500" height="454" alt="InPe&#x27; tutorial pictures"></kbd>
-
-<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936095528/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4476/23936095528_70439016f6.jpg" width="500" height="424" alt="InPe&#x27; tutorial pictures"></kbd>
+<table border="0">
+<tr> <td> <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936095418/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4466/23936095418_21cca23271.jpg" width="500" height="454" alt="InPe&#x27; tutorial pictures"></kbd> <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936095528/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4476/23936095528_70439016f6.jpg" width="500" height="424" alt="InPe&#x27; tutorial pictures"></kbd>
+</tr>
+</table>
 
 here is the prototype printed with red filament, of course you can choose a different material and color.
 
-<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080221/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4473/37789080221_0b30e9c467.jpg"  height="300" alt="InPe&#x27; tutorial pictures"></kbd> <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080421/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4461/37789080421_98690f451d.jpg"  height="300" alt="InPe&#x27; tutorial pictures"></kbd>
+
+<table border="0">
+<tr> <td> <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080221/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4473/37789080221_0b30e9c467.jpg"  height="300" alt="InPe&#x27; tutorial pictures"></kbd> <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080421/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4461/37789080421_98690f451d.jpg"  height="300" alt="InPe&#x27; tutorial pictures"></kbd>
+</tr>
+</table>
 
 
 The external case is made with a special material. It's a rubber 3D printer filament, and you need some special skill to use it to make this 3D model, ask to someone for advices if it's your first time. Here is the 3D model.
