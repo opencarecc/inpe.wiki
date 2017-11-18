@@ -172,18 +172,23 @@ Download here the 3D model and the dxf file of the leather piece. Here is an ima
 
 <kbd><img src="https://github.com/opencarecc/inpe/blob/master/pictures/Screen%20Shot%202017-11-15%20at%2020.33.19.png" width="600"></kbd>
 
-**IL FILE DXF DEL TAGLIO**
-
-Look at the picture how two parts appear while they are 3D printed.
-
-<kbd><img src="https://github.com/opencarecc/inpe/blob/master/pictures/IMG_20171115_184903.jpeg" width="600"></kbd>
-
-And they should be attached together like in this image, with a simple stitching or some studs.
+Hereafter the parts attached together and some main components inserted.
 
 <kbd><img src="https://github.com/opencarecc/inpe/blob/master/pictures/Screen%20Shot%202017-11-15%20at%2020.32.24.png" width="600"></kbd>
 
+**IL FILE DXF DEL TAGLIO**
 
-**INSERIRE DUE O TRE FOTO**
+In the picture below a 3D printer is making the model.
+
+<kbd><img src="https://github.com/opencarecc/inpe/blob/master/pictures/IMG_20171115_184903.jpeg" width="600"></kbd>
+
+To attach shells together you can use both a simple stitching or some studs.
+
+<kbd><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/IMG_20171116_113700.jpeg" width="600"></kbd>
+
+Then you need a wristband to contain the rubber shell with modules inside.
+
+<kbd><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/IMG_20171116_195911.jpeg" width="600"></kbd>
 
 **BREVE DESCRIZIONE DEL TIPO DI TESSUTO E SU COME AGGANCIARE COMPONENTI**
 
