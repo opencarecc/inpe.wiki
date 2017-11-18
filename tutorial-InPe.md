@@ -207,4 +207,3 @@ To set up the paramenters and the telephone number you can use the InPe touchscr
 **SPIEGARE IN POCHE PAROLE L'ALGORITMO DI RILEVAMENTO CADUTA**
 
 **SPIEGARE COME SETTARE DATA ORA, NUMERO DA AVVISARE E TIPO DI AVVISO**
-
