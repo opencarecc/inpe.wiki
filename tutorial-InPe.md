@@ -187,7 +187,6 @@ The external case is made with a special material. It's a rubber 3D printer fila
 </tr>
 </table>
 
-
 Links to 3D models are also here:
 * Outer case 01: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20outer%20case%2001.stl]]
 * Outer case 02: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20outer%20case%2002.stl]]
