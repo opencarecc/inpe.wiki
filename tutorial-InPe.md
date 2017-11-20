@@ -124,6 +124,26 @@ You can download here the six 3D parts to be printed.
 * Inner Robust Layer 05: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2005.stl]]
 * Inner Robust Layer 06: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2006.stl]]
 
+<table border="0">
+<tr> <td>
+<a data-flickr-embed="true"  href="https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2001.stl" title="InPe&#x27; tutorial pictures"><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/InPe%20Layer%2001.png" height="200" t="InPe&#x27; tutorial pictures"> <td>
+<a data-flickr-embed="true"  href="https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2002.stl" title="InPe&#x27; tutorial pictures"><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/InPe%20Layer%2002.png" height="200" alt="InPe&#x27; tutorial pictures">
+</tr> 
+</table>
+<table border="0">
+<tr> <td>
+<a data-flickr-embed="true"  href="https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2003.stl" title="InPe&#x27; tutorial pictures"><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/InPe%20Layer%2003.png" height="200" t="InPe&#x27; tutorial pictures">  <td>
+<a data-flickr-embed="true"  href="https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2004.stl" title="InPe&#x27; tutorial pictures"><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/InPe%20Layer%2004.png" height="200" alt="InPe&#x27; tutorial pictures"> 
+</tr> 
+</table>
+<table border="0">
+<tr> <td>
+<a data-flickr-embed="true"  href="https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2005.stl" title="InPe&#x27; tutorial pictures"><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/InPe%20Layer%2005.png" height="200" t="InPe&#x27; tutorial pictures"> <td>
+<a data-flickr-embed="true"  href="https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2006.stl" title="InPe&#x27; tutorial pictures"><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/InPe%20Layer%2006.png" height="200" alt="InPe&#x27; tutorial pictures">
+</tr>
+</table>
+
+
 Look at this image to have a full visual of the six layers, for each one is pointed out the front and the rear face.
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37740374076/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4475/37740374076_2ea7636cd6_c.jpg" width="600" alt="InPe&#x27; tutorial pictures">
