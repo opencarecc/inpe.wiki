@@ -115,7 +115,8 @@ You need certainly a watch case to use the InPe device. So you have different ch
 Let’s start with the 3D printed case. The modules are kept inside six different hard layers overlapped to form a small box, which is inserted in a rubber container shaped to rest on your wrist or on a belt. This type of case is very though so it's suitable for children making sports and other similar circumstances.
 
 ### Inner robust parts
-You can download here the 3D models to be printed.
+You can download here the six 3D parts to be printed.
+
 
 **~INSERIRE LINK AL MODELLO 3D**
 
@@ -149,15 +150,18 @@ Indeed from the main module two different set of cables exit, and to each cable 
 
 here is the prototype printed with red filament, of course you can choose a different material and color.
 
-
 <table border="0">
 <tr> <td> <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080221/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4473/37789080221_0b30e9c467.jpg"  height="280" alt="InPe&#x27; tutorial pictures"></kbd> <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37789080421/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4461/37789080421_98690f451d.jpg"  height="280" alt="InPe&#x27; tutorial pictures"></kbd>
 </tr>
 </table>
 
+The external case is made with a special material. It's a rubber 3D printer filament, and you need some special skill to use it to make this 3D model, ask to someone for advices if it's your first time. You can choose between two similar cases, one more suitable for coupling with wrist, other more appropriate for flat surfaces. Click on images to download correspondent 3D Model.
 
-The external case is made with a special material. It's a rubber 3D printer filament, and you need some special skill to use it to make this 3D model, ask to someone for advices if it's your first time. Here is the 3D model.
-~INSERIRE 3D MODEL CASE
+<kbd><a href="https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20outer%20case%2002.stl" title="InPe&#x27; tutorial pictures"><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/2017-11-20_143255.png" width="400" alt="3D Model 2"></kbd>
+
+<kbd><a href="https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20outer%20case%2001.stl" title="InPe&#x27; tutorial pictures"><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/2017-11-20_143149.png" width="400" alt="3D Model 1"></kbd>
+
+
 
 <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505194/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4495/37079505194_6d5459f47a.jpg" width="500" height="498" alt="InPe&#x27; tutorial pictures"></kbd>
 
