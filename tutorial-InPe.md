@@ -161,7 +161,11 @@ The external case is made with a special material. It's a rubber 3D printer fila
 
 <kbd><a href="https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20outer%20case%2001.stl" title="InPe&#x27; tutorial pictures"><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/2017-11-20_143149.png" width="400" alt="3D Model 1"></kbd>
 
+Links to 3D models are also here:
+* Outer case 01: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20outer%20case%2001.stl]]
+* Outer case 02: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20outer%20case%2002.stl]]
 
+Once you print and insert parts inside, your device should appear like this picture.
 
 <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505194/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4495/37079505194_6d5459f47a.jpg" width="500" height="498" alt="InPe&#x27; tutorial pictures"></kbd>
 
