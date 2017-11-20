@@ -117,8 +117,12 @@ Let’s start with the 3D printed case. The modules are kept inside six differen
 ### Inner robust parts
 You can download here the six 3D parts to be printed.
 
-
-**~INSERIRE LINK AL MODELLO 3D**
+* Inner Robust Layer 01: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2001.stl]]
+* Inner Robust Layer 02: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2002.stl]]
+* Inner Robust Layer 03: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2003.stl]]
+* Inner Robust Layer 04: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2004.stl]]
+* Inner Robust Layer 05: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2005.stl]]
+* Inner Robust Layer 06: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2006.stl]]
 
 Look at this image to have a full visual of the six layers, for each one is pointed out the front and the rear face.
 
