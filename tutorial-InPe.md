@@ -117,13 +117,6 @@ Let’s start with the 3D printed case. The modules are kept inside six differen
 ### Inner robust parts
 You can download here the six 3D parts to be printed.
 
-* Inner Robust Layer 01: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2001.stl]]
-* Inner Robust Layer 02: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2002.stl]]
-* Inner Robust Layer 03: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2003.stl]]
-* Inner Robust Layer 04: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2004.stl]]
-* Inner Robust Layer 05: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2005.stl]]
-* Inner Robust Layer 06: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2006.stl]]
-
 <table border="0">
 <tr> <td>
 <a data-flickr-embed="true"  href="https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2001.stl" title="InPe&#x27; tutorial pictures"><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/InPe%20Layer%2001.png" height="200" t="InPe&#x27; tutorial pictures"> <td>
@@ -143,6 +136,12 @@ You can download here the six 3D parts to be printed.
 </tr>
 </table>
 
+* Inner Robust Layer 01: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2001.stl]]
+* Inner Robust Layer 02: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2002.stl]]
+* Inner Robust Layer 03: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2003.stl]]
+* Inner Robust Layer 04: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2004.stl]]
+* Inner Robust Layer 05: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2005.stl]]
+* Inner Robust Layer 06: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20inner%20case%2006.stl]]
 
 Look at this image to have a full visual of the six layers, for each one is pointed out the front and the rear face.
 
