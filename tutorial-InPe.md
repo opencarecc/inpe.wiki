@@ -161,9 +161,13 @@ here is the prototype printed with red filament, of course you can choose a diff
 
 The external case is made with a special material. It's a rubber 3D printer filament, and you need some special skill to use it to make this 3D model, ask to someone for advices if it's your first time. You can choose between two similar cases, one more suitable for coupling with wrist, other more appropriate for flat surfaces. Click on images to download correspondent 3D Model.
 
-<kbd><a href="https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20outer%20case%2002.stl" title="InPe&#x27; tutorial pictures"><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/2017-11-20_143255.png" width="400" alt="3D Model 2"></kbd>
+<table border="0">
+<tr> <td> 
+<kbd><a href="https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20outer%20case%2002.stl" title="InPe&#x27; tutorial pictures"><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/2017-11-20_143255.png" height="220" alt="3D Model 2"></kbd>
+<kbd><a href="https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20outer%20case%2001.stl" title="InPe&#x27; tutorial pictures"><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/2017-11-20_143149.png" height="220" alt="3D Model 1"></kbd>
+</tr>
+</table>
 
-<kbd><a href="https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20outer%20case%2001.stl" title="InPe&#x27; tutorial pictures"><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/2017-11-20_143149.png" width="400" alt="3D Model 1"></kbd>
 
 Links to 3D models are also here:
 * Outer case 01: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20outer%20case%2001.stl]]
