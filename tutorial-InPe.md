@@ -105,7 +105,7 @@ From the Arduino Menu path sketch->include library -> add zip library add also t
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505334/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4490/37079505334_12958394ce_o.png" width="616" height="482" alt="InPe&#x27; tutorial pictures">
 
-# Sketch di InPe ~DA RISOLVERE~
+# Sketch di InPe (WIP)
 ...
 
 # A watch-case
@@ -202,10 +202,7 @@ Once you insert parts inside, your device should appear like this picture.
 
 Use a simple fabric band as bracelet, maybe a fabric wristband from a wristwatch.
 
-# Fabric wrist case 
-
-**DA COMPLETARE**
-
+# Rubber and leather wrist case (WIP)
 The soft wrist case is made from the same rubber filament of the shell you saw before, and housed on a leather layer.
 Download here the 3D model and the dxf file of the leather piece. Here is an image of the model.
 
@@ -214,8 +211,6 @@ Download here the 3D model and the dxf file of the leather piece. Here is an ima
 Hereafter the parts attached together and some main components inserted.
 
 <kbd><img src="https://github.com/opencarecc/inpe/blob/master/pictures/Screen%20Shot%202017-11-15%20at%2020.32.24.png" width="600"></kbd>
-
-**IL FILE DXF DEL TAGLIO**
 
 In the picture below a 3D printer is making the model.
 
@@ -229,20 +224,10 @@ Then you need a wristband to contain the rubber shell with modules inside.
 
 <kbd><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/IMG_20171116_195911.jpeg" width="600"></kbd>
 
-**BREVE DESCRIZIONE DEL TIPO DI TESSUTO E SU COME AGGANCIARE COMPONENTI**
-
-**pREGI E DIFETTI DI UNA SCELTA DI TALE TIPO: LEGGEREZZA, FRAGILITA' ETC**
-
-# Set up InPe
-If you have already uploaded the software, you only need to connect the USb cable to charge battery.
+# Set up InPe (WIP)
+If you have already uploaded the software, you only need to connect the USB cable to charge battery.
 
 <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/23936093218/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4507/23936093218_976c900d54.jpg" width="500" height="393" alt="InPe&#x27; tutorial pictures"></kbd>
 
-To set up the paramenters and the telephone number you can use the InPe touchscreen.
+To set up parameters and telephone number you can use the InPe touchscreen. Follow the simple instructions on the screen, then feel free to start your day with InPe protection.
 
-...
-**INSERIRE QUALCHE SCREENSHOT**
-
-**SPIEGARE IN POCHE PAROLE L'ALGORITMO DI RILEVAMENTO CADUTA**
-
-**SPIEGARE COME SETTARE DATA ORA, NUMERO DA AVVISARE E TIPO DI AVVISO**
