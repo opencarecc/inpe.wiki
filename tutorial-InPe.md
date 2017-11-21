@@ -192,13 +192,13 @@ Links to 3D models are also here:
 * Outer case 01: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20outer%20case%2001.stl]]
 * Outer case 02: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20outer%20case%2002.stl]]
 
-Print the piece in your 3D printer og go to your nearest Makerspace.
+Print the piece in your 3D printer or go to your nearest Makerspace.
 
-<kbd><img src="https://github.com/opencarecc/inpe/blob/master/pictures/_MG_9356.jpg" width="600"></kbd>
+<kbd><img src="https://github.com/opencarecc/inpe/blob/master/pictures/_MG_9356.jpg" width="550"></kbd>
 
 Once you insert parts inside, your device should appear like this picture.
 
-<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505194/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4495/37079505194_6d5459f47a.jpg" width="500" height="498" alt="InPe&#x27; tutorial pictures"></kbd>
+<kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505194/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4495/37079505194_6d5459f47a.jpg" width="550" height="498" alt="InPe&#x27; tutorial pictures"></kbd>
 
 Use a simple fabric band as bracelet, maybe a fabric wristband from a wristwatch.
 
