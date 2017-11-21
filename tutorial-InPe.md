@@ -178,6 +178,7 @@ here is the prototype printed with red filament, of course you can choose a diff
 </tr>
 </table>
 
+### External rubber case
 The external case is made with a special material. It's a rubber 3D printer filament, and you need some special skill to use it to make this 3D model, ask to someone for advices if it's your first time. You can choose between two similar cases, one more suitable for coupling with wrist, other more appropriate for flat surfaces. Click on images to download correspondent 3D Model.
 
 <table border="0">
@@ -191,7 +192,11 @@ Links to 3D models are also here:
 * Outer case 01: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20outer%20case%2001.stl]]
 * Outer case 02: [[https://github.com/opencarecc/inpe/blob/master/3Dmodels/inpe_%20outer%20case%2002.stl]]
 
-Once you print and insert parts inside, your device should appear like this picture.
+Print the piece in your 3D printer og go to your nearest Makerspace.
+
+<kbd><img src="https://github.com/opencarecc/inpe/blob/master/pictures/_MG_9356.jpg" width="600"></kbd>
+
+Once you insert parts inside, your device should appear like this picture.
 
 <kbd><a data-flickr-embed="true"  href="https://www.flickr.com/photos/wemake_cc/37079505194/in/album-72157688208301973/" title="InPe&#x27; tutorial pictures"><img src="https://farm5.staticflickr.com/4495/37079505194_6d5459f47a.jpg" width="500" height="498" alt="InPe&#x27; tutorial pictures"></kbd>
 
