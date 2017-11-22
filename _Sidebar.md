@@ -1,5 +1,4 @@
 
-* [_∽build your own safeguard watch~_](https://github.com/opencarecc/inpe/wiki/tutorial-InPe#introduction)
 * [Introduction](https://github.com/opencarecc/inpe/wiki/tutorial-InPe#introduction)
 * [BOM](https://github.com/opencarecc/inpe/wiki/tutorial-InPe#bom)
 * [Install Arduino](https://github.com/opencarecc/inpe/wiki/tutorial-InPe#install-arduino)
