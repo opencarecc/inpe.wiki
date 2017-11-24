@@ -220,9 +220,23 @@ To attach shells together you can use both a simple stitching or some studs.
 
 <kbd><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/IMG_20171116_113700.jpeg" width="600"></kbd>
 
-Then you need a wristband to contain the rubber shell with modules inside. Wristband is made froma leather sheet, cut with laser machine. Here is the .dxf file with the shape and holes to sewing: [[https://raw.githubusercontent.com/opencarecc/inpe/master/3Dmodels/IpEWristwatch.dxf]]
+Then you need a wristband to contain the rubber shell with modules inside. Wristband is made froma leather sheet, cut with laser machine. Here is the .dxf file with the shape and holes to sewing: [[https://raw.githubusercontent.com/opencarecc/inpe/master/3Dmodels/IpEWristwatch.dxf]].
 
 <kbd><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/IMG_20171116_195911.jpeg" width="600"></kbd>
+
+The cut leather out of the laser machine is like this:
+
+<kbd><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/Inpe_Leather1.jpg" width="600"></kbd>
+
+And sewing it to the rubber parts,
+
+<kbd><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/Inpe_confezione.jpg" width="600"></kbd>
+
+You obtain so a good solution to keep your device on wrist or arm.
+
+<kbd><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/Inpetest2.jpg" width="600"></kbd>
+
+Now insert modules and connect the battery.
 
 # Set up InPe (WIP)
 If you have already uploaded the software, you only need to connect the USB cable to charge battery.
