@@ -232,6 +232,8 @@ And sewing it to the rubber parts,
 
 You obtain so a good solution to keep your device on wrist or arm.
 
+<kbd><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/_MG_0598.jpg" width="600"></kbd>
+
 <kbd><img src="https://raw.githubusercontent.com/opencarecc/inpe/master/pictures/Inpetest2.jpg" width="600"></kbd>
 
 Now insert modules and connect the battery.
